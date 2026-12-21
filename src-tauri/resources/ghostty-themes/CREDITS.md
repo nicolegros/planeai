@@ -101,6 +101,8 @@ The Chester theme was created by [KH](https://github.com/spectralkh)
 
 The Citruszest theme was created by [zootedb0t](https://github.com/zootedb0t)
 
+The Clear Paper theme was created by [Chirag Singhal](https://github.com/chirag127/clear-paper)
+
 The CLRS theme was created by [jasonlong](https://github.com/jasonlong/iterm-clrs)
 
 The Cobalt2 theme was created by [wesbos](https://github.com/wesbos/Cobalt2-iterm)
@@ -221,7 +223,9 @@ The Gleam and Gleam Classic themes were created by [trag1c](https://github.com/t
 
 The Grok Day and Grok Night themes come from [promptegrity/grok-themes](https://github.com/promptegrity/grok-themes). The palettes are adapted from [xai-org/grok-build](https://github.com/xai-org/grok-build). [zasdaym](https://github.com/zasdaym) added these themes.
 
-The Gruber Darker theme was inspired by [Alexey Kutepov](https://github.com/rexim)
+The Gruber Darker theme was created for Emacs by [Jason Blevins](https://jblevins.org/projects/emacs-color-themes/) as a darker variant of [John Gruber's Gruber Dark theme for BBEdit](https://daringfireball.net/projects/bbcolors/schemes/), then adapted and extended by [Alexey Kutepov](https://github.com/rexim/gruber-darker-theme). Abi contributed the terminal port in [#447](https://github.com/mbadolato/iTerm2-Color-Schemes/pull/447).
+
+The Gruber Darker Legacy theme preserves that terminal port's original iTerm2 source and existing generated colors before the color-space and palette corrections in [#899](https://github.com/mbadolato/iTerm2-Color-Schemes/pull/899). It retains the P3 color-space tags and the differing green and foreground values; no colors have been redesigned.
 
 The Gruvbox Dark theme was created by [morhetz](https://github.com/morhetz) and added by [saccarosium](https://github.com/mcchrish)
 
@@ -290,7 +294,11 @@ The Karasu Night and Karasu Snow themes were created by [scozu](https://github.c
 
 The Karma themes (Karma Dark, Karma Light, Karma Dark HC, Karma Light HC, Karma Dark Dimmed, and Karma Light Dimmed) are based on the [Karma VS Code theme](https://sreetamdas.com/karma) by [Sreetam Das](https://github.com/sreetamdas) and were ported to iTerm2 by [Artur Spatari](https://github.com/aspatari/iterm2-karma).
 
+The Karazuri Umi, Karazuri Yoru, and Karazuri Kami themes were created by [Rishit](https://github.com/rishitxyz).
+
 The Kanso Ink, Kanso Mist, Kanso Zen, and Kanso Pearl themes were created by [webhooked](https://github.com/webhooked) and added by [Antonio Camargo](https://github.com/apcamargo).
+
+The [Knafeh](https://github.com/far-ouq/knafeh) theme was created by the Knafeh contributors.
 
 The Kolorit theme was created by [thomaspaulmann](https://github.com/thomaspaulmann)
 
@@ -354,6 +362,8 @@ The Monospace Dark and Monospace Light themes were created and added by [convent
 
 The theme moonfly was created by [bluz71](https://github.com/bluz71/vim-moonfly-colors)
 
+The Moss Rose and Moss Rose Light themes were created by [nlebedevinc](https://github.com/nlebedevinc/moss-rose).
+
 The theme Neopolitan was created by [daytonn](https://github.com/daytonn/iTerm2-Color-Schemes)
 
 The theme Neon was created by [phosphorcube](https://github.com/phosphorcube/iTerm2-Color-Schemes)
@@ -382,6 +392,8 @@ Nord-light was created by [Arctic Ice Studio](https://www.nordtheme.com/) and ad
 
 The Nord-wave theme was added by [Antonio Camargo](https://github.com/apcamargo). This theme was converted from the theme created by [dimitrisnl](https://github.com/dimitrisnl/nord-wave) using the [ditto](https://github.com/campvanilla/ditto) tool.
 
+The NOTT Nótt, NOTT Rökkr and NOTT Dagr themes were created by [NOTT](https://github.com/nott-theme/iterm2)
+
 The NvimDark and NvimLight themes were added by [slavamak](https://github.com/slavamak)
 
 The Obsidian theme was on my hard drive and I don't recall where it came from. If anyone knows, ping me and I'll link back to the author(s).
@@ -392,7 +404,11 @@ The Oceanic Next theme was created by [mhartington](https://github.com/mhartingt
 
 The Moonwalk theme was created by [Jian](https://github.com/thejian)
 
+The One Dark Classic themes (One Dark Classic - Dark, Darker, Cool, Deep, Warm and Warmer, and the Light version of each, such as One Dark Classic - Deep Light) were created by [navarasu](https://github.com/navarasu/onedark.nvim).
+
 The One Dark Two theme was created by [beatreichenbach](https://github.com/beatreichenbach/one-dark-two), based on Atom's One Dark with brighter text.
+
+The OneDark-Pro theme was created by [VictorPL](https://github.com/VictorPLopes), based on [Binaryify's OneDark-Pro theme for Visual Studio Code](https://github.com/Binaryify/OneDark-Pro).
 
 The One Double Dark and One Double Light themes were created by [pamburus](https://github.com/pamburus/one-double), based on One Half and Atom's One, with a visibility fix for the bright black color in the dark variant and altered bright colors in both variants.
 
@@ -500,6 +516,8 @@ The theme Subliminal was created by [gdsrosa](https://github.com/gdsrosa/sublimi
 
 The theme Sugarplum was created by [lemonlime0x3C33](https://github.com/lemonlime0x3C33/iTerm2-Color-Schemes-Sugarplum)
 
+The Sumi Ink theme was created by [EldinBegano](https://github.com/EldinBegano); it also ships ports for yazi, fzf, delta and oh-my-posh in [sumi-ink](https://github.com/EldinBegano/sumi-ink).
+
 The Sunset Drive theme was created by [tahayvr](https://github.com/tahayvr)
 
 The scheme Symfonic was inspired by the color scheme used in the [documentation](http://symfony.com/doc/current/book/index.html) for the [Symfony](http://www.symfony.com) PHP Framework.
@@ -521,6 +539,8 @@ The Synthwave Everything theme was created by [smithbm2316](https://github.com/s
 The Tango Adapted theme and its slightly less bright counterpart Tango Half Adapted were created by [crowsonkb](https://github.com/crowsonkb), based on iTerm2's Tango Light theme.
 
 The Teerb theme was created by [Teerb](https://gist.github.com/teerb/1360453)
+
+The Termius Dark and Termius Light themes are the default color schemes of the [Termius](https://termius.com) SSH client and were ported by [KubesDavid](https://github.com/KubesDavid).
 
 The Thayer Bright theme was found [here](https://github.com/t3chnoboy/thayer-bright-iTerm)
 
@@ -572,7 +592,7 @@ The scheme Zenburn was inspired by the [Zenburn](http://sunaku.github.io/zenburn
 
 The Xcode dark, Xcode dark (High Contrast), Xcode light, Xcode light (High Contrast), and Xcode WWDC themes were all created by [lunacookies](https://github.com/lunacookies/vim-colors-xcode).
 
-The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenbones_light, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim)
+The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim). The former `zenbones_light` / **Zenbones Light** identity was removed because its palette was identical to canonical **Zenbones** (the upstream light theme); use **Zenbones** instead. **Zenbones Dark** is unchanged.
 
 The Breadog theme was created by [Ruby Klover](https://gitlab.com/warningnonpotablewater/breadog)
 
@@ -920,7 +940,7 @@ The Yngwie's Strat theme was created by [Mark Badolato](https://terminalthemes.c
 
 The iglass Dark and iglass Light themes were created by [Vuk Topalovic](https://github.com/vukkt) for [iglass](https://github.com/vukkt/iglass).
 
-The Zacess Light, Zacess Dark, Zacess Yellow on Black, Zacess Cream, Zacess High Contrast Dark, Zacess High Contrast Light, Zacess Deep Contrast Dark and Zacess Deep Contrast Light themes were created by [Zacess](https://zacess.com). Source: [zacesshq/themes](https://github.com/zacesshq/themes), released under the [MIT License](https://github.com/zacesshq/themes/blob/main/LICENSE).
+The Zacess Light, Zacess Dark, Zacess Yellow on Black, Zacess Cream, Zacess High Contrast Dark, Zacess High Contrast Light, Zacess Deep Contrast Dark, Zacess Deep Contrast Light, Zacess Warm Dark and Zacess Warm Light themes were created by [Zacess](https://zacess.com). Source: [zacesshq/themes](https://github.com/zacesshq/themes), released under the [MIT License](https://github.com/zacesshq/themes/blob/main/LICENSE).
 
 The Analyzed Dark theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
 
@@ -965,3 +985,591 @@ The Paper Crane: Midnight Ink theme was created by [Mark Badolato](https://termi
 The Sonoran Afterglow theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
 
 The Sonoran Blue Hour theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The KIZZ theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Vaughn theme was created by [Mark Badolato](https://github.com/mbadolato).
+
+The All-Nighter theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Numix Dark theme was created by [Tom Hardy](https://terminalthemes.com/users/01M6G8VVMHJBGX9E7F7NM54JF8).
+
+The Numix Light theme was created by [Tom Hardy](https://terminalthemes.com/users/01M6G8VVMHJBGX9E7F7NM54JF8).
+
+The Tideglass theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Wasteland Terminal theme was created by [chlp](https://github.com/chlp/ghostty-fallout-theme).
+
+The Nudisia theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Deep In Purple theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Don't Panic theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Stone theme was created by [Kyle Purdon](https://github.com/kpurdon) with OpenAI Codex assistance. Inspired by the macOS Stone solid desktop color, it pairs a slightly darker neutral gray background with an original, muted mineral palette.
+
+The mistpine theme was created by [Luan Utimura](https://github.com/mistpine/mistpine).
+
+The Stranger Theme Dimension X, Stranger Theme Hawkins, Stranger Theme Starcourt, Stranger Theme The Lab, Stranger Theme Tigers and Stranger Theme Upside Down themes were created by [Stranger Theme](https://github.com/stranger-theme/stranger-theme).
+
+The 🇺🇸 U.S. Air Force theme was created by Mark Badolato.
+
+The 🇺🇸 U.S. Army theme was created by Mark Badolato.
+
+The 🇺🇸 U.S. Coast Guard theme was created by Mark Badolato.
+
+The 🇺🇸 U.S. Marine Corps theme was created by Mark Badolato.
+
+The 🇺🇸 U.S. Navy theme was created by Mark Badolato.
+
+The 🇺🇸 U.S. Space Force theme was created by Mark Badolato.
+
+The Apple Pie theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Autumn Quilt theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Black Friday theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Blue Ribbon Turkey theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Butternut Squash theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Candlelit Table theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Cider Press theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Cornucopia theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Cranberry Sauce theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Fireside Feast theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The First Frost theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Gravy theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Green Bean Casserole theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Harvest Time Moon theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Leftover Sandwich theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Maple Glaze theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Mashed Potatoes theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Mayflower theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The November Night theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Pecan Pie theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Pilgrim Hat theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Pilgrim Linen theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Pumpkin Pie theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Roast Turkey theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Sage Stuffing theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Sweet Potato Casserole theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Thankful Twilight theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Turkey Trot theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Wishbone theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Heritage Themes schemes (Ainu, Aizome, Bengal, Danqing, Edo, Gujarat, Hmong, Holi, Kalaallisuut, Kalamkari, Kashubia, Kerala, Łowicz, Maramureș, Maya, Morocco, Mudhif, Mughal, Ndebele, Peru, Podhale, Punjab, Rajasthan, Sardinia, Shaker, Shuimo, Tamil, Wixárika, Wuxing, Yolŋu, Zalipie and Złotnica) were created by [Heritage Themes](https://github.com/heritage-themes/heritage-themes).
+
+The Wild Charm themes (Wild Charm Dark, Wild Charm Light) were created by [Maxim Kim](https://github.com/habamax) to be a vibrant and playful colorscheme for [Vim](https://github.com/vim/colorschemes/blob/master/colors/wildcharm.vim). They were added by [ran8km](https://github.com/ran8km).
+
+The 1K Confetti theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Comma Club theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Grand Terminal theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Arabian Knights theme was created by Mark Badolato.
+
+The Atom Ant theme was created by Mark Badolato.
+
+The Banana Buggies theme was created by Mark Badolato.
+
+The Banana Vac theme was created by Mark Badolato.
+
+The Bingo theme was created by Mark Badolato.
+
+The Danger Island theme was created by Mark Badolato.
+
+The Drooper theme was created by Mark Badolato.
+
+The Fleegle theme was created by Mark Badolato.
+
+The Micro Ventures theme was created by Mark Badolato.
+
+The Precious Pupp theme was created by Mark Badolato.
+
+The Secret Squirrel theme was created by Mark Badolato.
+
+The Snorky theme was created by Mark Badolato.
+
+The Sour Grapes theme was created by Mark Badolato.
+
+The Splits Clubhouse theme was created by Mark Badolato.
+
+The The Adventures of Gulliver theme was created by Mark Badolato.
+
+The The Hillbilly Bears theme was created by Mark Badolato.
+
+The The New Adventures of Huckleberry Finn theme was created by Mark Badolato.
+
+The The Three Musketeers theme was created by Mark Badolato.
+
+The Tra La La theme was created by Mark Badolato.
+
+The Blue Hour Desk theme was created by Mark Badolato.
+
+The Campfire theme was created by Mark Badolato.
+
+The Deep Orchard theme was created by Mark Badolato.
+
+The Dogbody theme was created by Mark Badolato.
+
+The Duskwater theme was created by Mark Badolato.
+
+The Great Hall theme was created by Mark Badolato.
+
+The Inkstone theme was created by Mark Badolato.
+
+The Inside the Cabins theme was created by Mark Badolato.
+
+The Laughing Loon theme was created by Mark Badolato.
+
+The Lilac Paper theme was created by Mark Badolato.
+
+The Nightjar theme was created by Mark Badolato.
+
+The North Woods theme was created by Mark Badolato.
+
+The Oatmilk theme was created by Mark Badolato.
+
+The Open Sky theme was created by Mark Badolato.
+
+The Porcelain Field theme was created by Mark Badolato.
+
+The Quiet Sage theme was created by Mark Badolato.
+
+The Rosewood Ink theme was created by Mark Badolato.
+
+The Shirley's Shop theme was created by Mark Badolato.
+
+The Snipe theme was created by Mark Badolato.
+
+The The Great Road theme was created by Mark Badolato.
+
+The The Waterfront theme was created by Mark Badolato.
+
+The Towering Pines theme was created by Mark Badolato.
+
+The Velvet Slate theme was created by Mark Badolato.
+
+The Wake Up Bell theme was created by Mark Badolato.
+
+The Oxocarbon Grey theme was created by [Viraj](https://github.com/viraj-s15/oxocarbon-grey).
+
+The Condo — Couple on Blue Striped Chair theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Condo — Dancing to Miles theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Condo — Green and Purple Head theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Condo — Lost at Sea theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Condo — Nude 33 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Condo — The Fallen Butler theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Condo — Untitled 1983 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Daylight theme was created by [Woodwose](https://terminalthemes.com/users/01M89WTEBS7W2VS9HGVCQ27FNE).
+
+The De Amaral — Alquimia Plata theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The De Amaral — Bruma D1 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The De Amaral — Cenit 2 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The De Amaral — Lienzo B theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The De Amaral — Moya F theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The De Amaral — Nébula 8 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The De Amaral — Pirámide D theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — Buildings Lancaster theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — Calla Lilies theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — End of the Parade theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — My Egypt theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — Provincetown Dunes theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — Sail in Two Movements theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Demuth — Welcome to Our City theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Brume theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Crépuscule theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Effet du Matin theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Lumière Dorée theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Nymphéas theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Plein Soleil theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Monet — Soleil Couchant theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — Ahmi in Egypt theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — Messengers theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — Orbits theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — Sea Change theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — Tall Ginger theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — The Fountains theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Pelton — Winter theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — Cataract theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — Fall theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — Ka theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — Late Morning theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — Nataraja theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — Red with Red 1 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Riley — To a Summer's Day theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — Black and Gray theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — Blue and Gray theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — Blue Divided by Blue theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — Four Darks in Red theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — No. 4 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — Untitled 1957 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Rothko — Untitled 1969 theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Electric Dress theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Gate of Hell theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Late Clarity theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Neon District theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Red and Black theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Thanks Sam theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — The Void theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Aurora Pause theme was created by Mark Badolato.
+
+The Blue on Blue Hour theme was created by Mark Badolato.
+
+The Boxing Day Breather theme was created by Mark Badolato.
+
+The Candle in the Window theme was created by Mark Badolato.
+
+The Candy Cane theme was created by Mark Badolato.
+
+The Champagne theme was created by Mark Badolato.
+
+The Champagne Buffer theme was created by Mark Badolato.
+
+The Coal in the Console theme was created by Mark Badolato.
+
+The Confetti Countdown theme was created by Mark Badolato.
+
+The Disco Diff theme was created by Mark Badolato.
+
+The Dreidel Spin theme was created by Mark Badolato.
+
+The Eight Bright Nights theme was created by Mark Badolato.
+
+The Evergreen Escape theme was created by Mark Badolato.
+
+The Festival of Bytes theme was created by Mark Badolato.
+
+The Fresh Page Pending theme was created by Mark Badolato.
+
+The Frosted Fern theme was created by Mark Badolato.
+
+The Frosty the Snowterminal theme was created by Mark Badolato.
+
+The Gelt Trip theme was created by Mark Badolato.
+
+The Gift Wrap Party theme was created by Mark Badolato.
+
+The Gingerbread Debugger theme was created by Mark Badolato.
+
+The Golden Stocking theme was created by Mark Badolato.
+
+The Happy New Year theme was created by Mark Badolato.
+
+The Hearthside Pages theme was created by Mark Badolato.
+
+The Imani Dawn theme was created by Mark Badolato.
+
+The Jingle Bells theme was created by Mark Badolato.
+
+The Kente Cadence theme was created by Mark Badolato.
+
+The Kinara Glow theme was created by Mark Badolato.
+
+The Kujichagulia theme was created by Mark Badolato.
+
+The Kuumba Canvas theme was created by Mark Badolato.
+
+The Las Posadas Lanterns theme was created by Mark Badolato.
+
+The Last Save of the Year theme was created by Mark Badolato.
+
+The Latke Break theme was created by Mark Badolato.
+
+The Longest Night theme was created by Mark Badolato.
+
+The Mazao Morning theme was created by Mark Badolato.
+
+The Midnight Commit theme was created by Mark Badolato.
+
+The Midwinter Moss theme was created by Mark Badolato.
+
+The Mistletoe Mode theme was created by Mark Badolato.
+
+The Nia by Night theme was created by Mark Badolato.
+
+The North Pole Post Office theme was created by Mark Badolato.
+
+The Ōmisoka Quiet theme was created by Mark Badolato.
+
+The One More Candle theme was created by Mark Badolato.
+
+The Peppermint Plot theme was created by Mark Badolato.
+
+The Presents Tense theme was created by Mark Badolato.
+
+The Returning Light theme was created by Mark Badolato.
+
+The Ribbon & Return theme was created by Mark Badolato.
+
+The Rudolph the Red-Nosed Renderer theme was created by Mark Badolato.
+
+The Saint Lucia Morning theme was created by Mark Badolato.
+
+The Santa Syntax theme was created by Mark Badolato.
+
+The Silent Night Shift theme was created by Mark Badolato.
+
+The Silver Shamash theme was created by Mark Badolato.
+
+The Sleigh Ride theme was created by Mark Badolato.
+
+The Snowglobe Stories theme was created by Mark Badolato.
+
+The Sugarplum Syntax theme was created by Mark Badolato.
+
+The Tinsel Town theme was created by Mark Badolato.
+
+The Ujamaa Market theme was created by Mark Badolato.
+
+The Ujima Workshop theme was created by Mark Badolato.
+
+The Umoja Afterglow theme was created by Mark Badolato.
+
+The Velvet Noel theme was created by Mark Badolato.
+
+The Yule Log On theme was created by Mark Badolato.
+
+The Agent Smith theme was created by Mark Badolato.
+
+The Apoc theme was created by Mark Badolato.
+
+The Blue Pill theme was created by Mark Badolato.
+
+The Bobby B theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Cypher theme was created by Mark Badolato.
+
+The Dozer theme was created by Mark Badolato.
+
+The Morpheus theme was created by Mark Badolato.
+
+The Mouse theme was created by Mark Badolato.
+
+The Nebuchadnezzar theme was created by Mark Badolato.
+
+The Red Pill theme was created by Mark Badolato.
+
+The Switch theme was created by Mark Badolato.
+
+The The Construct theme was created by Mark Badolato.
+
+The The Oracle theme was created by Mark Badolato.
+
+The Trinity theme was created by Mark Badolato.
+
+The Quiet Momentum theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Quiet Momentum Lavender theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The High Ocean theme was created by [TmNguyen12](https://github.com/TmNguyen12/high-ocean-theme).
+
+The Kurayami Original theme was created by [Kevin M](https://github.com/kevinm6/kurayami.nvim).
+
+The Apricot Margin theme was created by Mark Badolato.
+
+The Carbon Bloom theme was created by Mark Badolato.
+
+The Clay Notebook theme was created by Mark Badolato.
+
+The Cobalt Reverie theme was created by Mark Badolato.
+
+The Espresso Afterglow theme was created by Mark Badolato.
+
+The Juniper Glass theme was created by Mark Badolato.
+
+The Lemon Linen theme was created by Mark Badolato.
+
+The Moonlit Graphite theme was created by Mark Badolato.
+
+The Mosslight theme was created by Mark Badolato.
+
+The Mulberry Room theme was created by Mark Badolato.
+
+The Periwinkle Postscript theme was created by Mark Badolato.
+
+The Petrol Hours theme was created by Mark Badolato.
+
+The Stag Dark theme was created by [AntlerCode](https://github.com/AntlerCode) as part of [Stag Theme](https://github.com/AntlerCode/stag-theme).
+
+The Aubergine Royale theme was created by Mark Badolato.
+
+The Black Tie Starlight theme was created by Mark Badolato.
+
+The Bordeaux Bijou theme was created by Mark Badolato.
+
+The Burnished Copper theme was created by Mark Badolato.
+
+The Buttercup theme was created by Mark Badolato.
+
+The Celadon Halo theme was created by Mark Badolato.
+
+The Copper Cuvée theme was created by Mark Badolato.
+
+The Coral Cameo theme was created by Mark Badolato.
+
+The Damson theme was created by Mark Badolato.
+
+The Deep Laurel theme was created by Mark Badolato.
+
+The Dusk in Cashmere theme was created by Mark Badolato.
+
+The Emerald Encore theme was created by Mark Badolato.
+
+The Evening Iris theme was created by Mark Badolato.
+
+The Gilded Porcelain theme was created by Mark Badolato.
+
+The Golden Hush theme was created by Mark Badolato.
+
+The Lilac Chandelier theme was created by Mark Badolato.
+
+The Lucky Thirteen Hundred theme was created by Mark Badolato.
+
+The Malachite Moon theme was created by Mark Badolato.
+
+The Obsidian Afterhours theme was created by Mark Badolato.
+
+The Olive Grove theme was created by Mark Badolato.
+
+The Opaline Hour theme was created by Mark Badolato.
+
+The Peach Parasol theme was created by Mark Badolato.
+
+The Peacock Soirée theme was created by Mark Badolato.
+
+The Pistachio Prive theme was created by Mark Badolato.
+
+The Rose Quartz Fizz theme was created by Mark Badolato.
+
+The Rosewater theme was created by Mark Badolato.
+
+The Sandstone theme was created by Mark Badolato.
+
+The Sapphire Marquee theme was created by Mark Badolato.
+
+The Sea Glass theme was created by Mark Badolato.
+
+The Skylark theme was created by Mark Badolato.
+
+The Stillwater theme was created by Mark Badolato.
+
+The Velvet Undertow theme was created by Mark Badolato.
+
+The Wisteria Waltz theme was created by Mark Badolato.
+
+The Knurl themes were created by [Knurl](https://github.com/knurl-theme).
+
+The Basileous Dark and Basileous Light themes were created by [Vasil Vasilev](https://github.com/afterdamage) ([basileous.com](https://basileous.com)).
+
+The Acoustic Alchemy theme was created by Mark Badolato.
+
+The Crufty theme was created by Mark Badolato.
+
+The Electric Mayhem theme was created by Mark Badolato.
+
+The Freak Show theme was created by Mark Badolato.
+
+The Glacier Sorbet theme was created by Mark Badolato.
+
+The Mauve Mirage theme was created by Mark Badolato.
+
+The Mulberry Static theme was created by Mark Badolato.
+
+The Pomelo Terrace theme was created by Mark Badolato.
+
+The Rain on Zinc theme was created by Mark Badolato.
+
+The Smartphone theme was created by Mark Badolato.
+
+The Terracotta Radio theme was created by Mark Badolato.
+
+The Zoomie theme was created by Mark Badolato.
+
+The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenbones_light, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim)
+
+The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenbones_light, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim)
+
+The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenbones_light, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim)
